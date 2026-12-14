@@ -1,1 +1,1 @@
-{"version":"0.0.1","tags":{"streamtags":[]},"exports":[],"displayName":"packs-test","name":"packs-test","minLogStreamVersion":"4.12.0"}
+{"name":"packs-test","version":"0.0.2","displayName":"packs-test","tags":{"streamtags":[]},"exports":[],"minLogStreamVersion":"4.12.0"}
